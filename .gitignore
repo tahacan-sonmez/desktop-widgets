@@ -1,0 +1,18 @@
+# Çalışma zamanı çıktıları
+*.log
+
+# Düzenleyici ve sistem artıkları
+.vscode/
+.idea/
+*.swp
+*~
+.DS_Store
+
+# Kullanıcı verisi burada tutulmaz (bkz. ~/.config/desktop-widgets),
+# yine de yanlışlıkla kopyalanan bir yapılandırma depoya girmesin.
+layout.json
+settings.json
+reminders.json
+notes.json
+events.json
+sticky-*.json

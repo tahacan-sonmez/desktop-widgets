@@ -1,0 +1,13 @@
+[Desktop Entry]
+Type=Application
+Name=Masaüstü Widget'ları
+Name[en]=Desktop Widgets
+Comment=macOS tarzı HTML/CSS masaüstü widget panosu
+Comment[en]=macOS-style HTML/CSS desktop widget board
+Exec=@BINDIR@/desktop-widgets
+Icon=preferences-desktop-wallpaper
+Terminal=false
+Categories=Utility;
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+X-GNOME-Autostart-Delay=4

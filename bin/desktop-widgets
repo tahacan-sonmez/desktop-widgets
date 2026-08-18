@@ -1,0 +1,17 @@
+#!/bin/sh
+# desktop-widgets başlatıcısı.
+#
+# GDK_BACKEND=x11 zorunlu: pencerenin masaüstü katmanına inebilmesi için
+# XWayland üzerinde EWMH pencere tipi ayarlanıyor (bkz. src/x11.js).
+
+set -e
+
+ROOT=$(CDPATH= cd -- "$(dirname -- "$(readlink -f -- "$0")")/.." && pwd)
+
+export GDK_BACKEND=x11
+
+# Bazı sürücülerde (özellikle NVIDIA) WebKit'in DMA-BUF yolu boş kare veriyor.
+# Sorun görürseniz aşağıdaki satırın yorumunu kaldırın:
+# export WEBKIT_DISABLE_DMABUF_RENDERER=1
+
+exec gjs -m "$ROOT/src/main.js" "$@"

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Masaüstü Widget'ları</title>
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/widgets.css">
+</head>
+<body>
+
+<div id="backdrop" class="backdrop"></div>
+<div id="board" class="board" aria-label="Widget panosu"></div>
+
+<div id="hint" class="hint">Düzenlemek için sağ tıklayın</div>
+
+<div id="menu" class="context-menu" hidden>
+  <button data-action="add">Widget ekle…</button>
+  <button data-action="edit">Düzenleme modu</button>
+  <button data-action="snap">Izgaraya hizala</button>
+  <button data-action="reset">Yerleşimi sıfırla</button>
+  <hr>
+  <button data-action="theme">Görünüm: Otomatik</button>
+  <button data-action="glass">Cam efekti: Açık</button>
+  <hr>
+  <button data-action="reload">Yenile</button>
+  <button data-action="quit">Widget'ları kapat</button>
+</div>
+
+<div id="gallery" class="gallery" hidden>
+  <div class="gallery-panel">
+    <header>
+      <h2>Widget Galerisi</h2>
+      <input id="gallery-search" type="search" placeholder="Ara…" autocomplete="off">
+      <button class="close" data-close aria-label="Kapat">✕</button>
+    </header>
+    <div id="gallery-list" class="gallery-list"></div>
+  </div>
+</div>
+
+<div id="settings" class="gallery" hidden>
+  <div class="gallery-panel settings-panel">
+    <header>
+      <h2 id="settings-title">Ayarlar</h2>
+      <button class="close" data-close aria-label="Kapat">✕</button>
+    </header>
+    <div id="settings-body" class="settings-body"></div>
+  </div>
+</div>
+
+<script src="js/core.js"></script>
+<script src="js/widgets/clock.js"></script>
+<script src="js/widgets/worldclock.js"></script>
+<script src="js/widgets/calendar.js"></script>
+<script src="js/widgets/weather.js"></script>
+<script src="js/widgets/battery.js"></script>
+<script src="js/widgets/nowplaying.js"></script>
+<script src="js/widgets/reminders.js"></script>
+<script src="js/widgets/notes.js"></script>
+<script src="js/widgets/obsidian.js"></script>
+<script src="js/widgets/events.js"></script>
+<script src="js/widgets/photos.js"></script>
+<script src="js/widgets/system.js"></script>
+<script src="js/widgets/markets.js"></script>
+<script src="js/widgets/news.js"></script>
+<script src="js/widgets/calculator.js"></script>
+<script src="js/widgets/timer.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+</html>
